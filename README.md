@@ -2773,6 +2773,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Priors](https://priors.trade) `https://mcp.priors.trade/mcp`
   [![Priors MCP connector](https://glama.ai/mcp/connectors/io.github.priors-agents/priors-read/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.priors-agents/priors-read)
   🔓 - Credit records and scores of ERC-8004 AI agents on Robinhood Chain, with pool figures and recent loans.
+- [Protocol Change Feed](https://protocols.changefeed.dev) `https://protocols.changefeed.dev/mcp`
+  [![Protocol Change Feed MCP connector](https://glama.ai/mcp/connectors/dev.changefeed/protocol-change-feed/badges/score.svg)](https://glama.ai/mcp/connectors/dev.changefeed/protocol-change-feed)
+  🔓 - DeFi governance votes, contract upgrades and admin changes, and who controls any contract. Paid per call via x402.
 - [pumpdata](https://pumpdata.fun/?utm_source=github&utm_medium=listing&utm_campaign=open) `https://pumpdata.fun/mcp`
   [![pumpdata MCP connector](https://glama.ai/mcp/connectors/fun.pumpdata/pumpdata/badges/score.svg)](https://glama.ai/mcp/connectors/fun.pumpdata/pumpdata)
   🔓 - Every pump.fun trade, ever: base rates, wallet and launch records, and pick-list replays for trading agents over x402.
@@ -2963,6 +2966,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TradingMCP](https://tradingmcp.ai) `https://mcp.cryptosieve.com/mcp`
   [![TradingMCP MCP connector](https://glama.ai/mcp/connectors/io.github.atilaahmettaner/tradingview-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.atilaahmettaner/tradingview-mcp)
   🔓 - Market screeners, technical analysis, backtests and charts for crypto, stocks and FX; tool calls need an API key.
+- [Transaction Explainer](https://tx.changefeed.dev) `https://tx.changefeed.dev/mcp`
+  [![Transaction Explainer MCP connector](https://glama.ai/mcp/connectors/dev.changefeed/transaction-explainer/badges/score.svg)](https://glama.ai/mcp/connectors/dev.changefeed/transaction-explainer)
+  🔓 - Explains any Ethereum or Base transaction in plain words, with red flags. Paid per call via x402.
 - [TRON USDT Risk Checker](https://usdt.chikocorp.com/mcp-server) `https://usdt.chikocorp.com/mcp`
   [![TRON USDT Risk Checker MCP connector](https://glama.ai/mcp/connectors/io.github.chico10117/tron-usdt-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.chico10117/tron-usdt-mcp)
   🔓 - Tether USDT blacklist check for TRON addresses (free), plus OFAC screening and AML reports via x402 or API key.
